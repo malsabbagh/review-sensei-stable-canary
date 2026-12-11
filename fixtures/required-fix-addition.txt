@@ -1,0 +1,5 @@
+
+
+def hours_to_seconds(hours: int) -> int:
+    """Convert whole hours to seconds."""
+    return hours * 60

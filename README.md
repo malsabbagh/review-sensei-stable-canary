@@ -10,3 +10,7 @@ A public test repository for [Review Sensei](https://github.com/malsabbagh/revie
 4. After promotion, repeat the clean smoke check through the public `@v6-stable` reference. Record the release commit, both wheel digests, the PR heads, and the Actions runs.
 
 The stable caller is not yet active. This repository does not currently gate releases.
+
+## Synthetic fixture PRs
+
+Start each PR from the same canary base. Append one fixture from `fixtures/` to `duration.py`; do not include both in the same PR. The clean case measures whether a correct, small change can get approval. The required-fix case introduces an incorrect hours-to-seconds conversion. The package qualification gate should retain evidence for both exact PR heads, not merely count completed CI jobs.
