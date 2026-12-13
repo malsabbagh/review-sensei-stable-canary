@@ -1,0 +1,15 @@
+# Only public synthetic fixtures are reviewed in this canary repository.
+schema: 1
+inference:
+  backend: cloud-ollama
+  model: deepseek-v4.1-flash:cloud
+github:
+  automatic_reviews: true
+  writes: true
+  reviews: auto-approve
+  mentions: false
+  learning: disabled
+  artifacts: none
+advanced:
+  egress:
+    allow_data_egress: true
