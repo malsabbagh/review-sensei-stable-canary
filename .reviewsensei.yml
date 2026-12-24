@@ -13,3 +13,7 @@ github:
 advanced:
   egress:
     allow_data_egress: true
+integrations:
+  autofix:
+    enabled: true
+    mode: explicit
